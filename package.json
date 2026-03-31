@@ -1,0 +1,16 @@
+{
+  "name": "dado-rpg",
+  "module": "index.ts",
+  "type": "module",
+  "private": true,
+  "devDependencies": {
+    "@types/bun": "latest"
+  },
+  "peerDependencies": {
+    "typescript": "^5"
+  },
+  "dependencies": {
+    "mqtt": "^5.15.0",
+    "three": "^0.183.2"
+  }
+}
