@@ -70,17 +70,10 @@ button.addEventListener('click', () => {
 clearButton.addEventListener('click', clearHistory);
 
 
-// Configurações iniciais da cena, cor do fundo, câmera e renderizador
-
-
-
-
 
 diceType.addEventListener('change', (e) => {
     cube = createDice(e.target.value, scene);
 });
-
-//Criação do cubo e adicionando luz direcional para iluminar a cena
 
 
 // Função de animação para renderizar a cena e atualizar a rotação do cubo
